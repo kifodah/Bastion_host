@@ -1,4 +1,4 @@
-# 🛡️ Bastion Host
+# 🛡️ Aws-Ec2-Bastion-Host
 
 A secure bastion host (jump server) setup for managing access to private infrastructure, integrating AWS Systems Manager (SSM) Agent for session-based connectivity without exposing SSH ports publicly.
 
