@@ -6,7 +6,7 @@ A secure bastion host (jump server) setup for managing access to private infrast
 
 ## 📋 Overview
 
-This repository contains the configuration and setup files for a **Bastion Host** — a hardened, single-purpose server that acts as a secure entry point to a private network. It uses the **Amazon SSM Agent** to allow authenticated, auditable access without requiring open inbound SSH ports.
+This repository contains the configuration and setup files for a **Bastion Host** a hardened, single-purpose server that acts as a secure entry point to a private network. It uses the **Amazon SSM Agent** to allow authenticated, auditable access without requiring open inbound SSH ports.
 
 ---
 
@@ -78,7 +78,7 @@ ssh -i ~/.ssh/your-key.pem -J ec2-user@<bastion-ip> ec2-user@<private-host-ip>
 - All sessions are **logged and auditable** via AWS CloudTrail and SSM Session Manager.
 - IAM roles should follow the **principle of least privilege**.
 - Rotate SSH keys and review `.ssh/authorized_keys` regularly.
-- `.bash_history` is included for audit purposes — avoid storing sensitive commands.
+- `.bash_history` is included for audit purposes, avoid storing sensitive commands.
 
 ---
 
